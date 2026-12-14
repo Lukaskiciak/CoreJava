@@ -1,0 +1,27 @@
+[
+  {
+    "username": "Admin",
+    "password": "admin123",
+    "expected": "Dashboard"
+  },
+  {
+    "username": "Admin",
+    "password": "wrong123",
+    "expected": "Invalid credentials"
+  },
+  {
+    "username": "wronguser",
+    "password": "admin123",
+    "expected": "Invalid credentials"
+  },
+  {
+    "username": "",
+    "password": "admin123",
+    "expected": "Required"
+  },
+  {
+    "username": "Admin",
+    "password": "",
+    "expected": "Required"
+  }
+]
